@@ -1127,7 +1127,7 @@ service NietzscheDB {
   rpc RunJaccardSimilarity(JaccardRequest)     returns (SimilarityResponse);
 
   // ── Lifecycle ─────────────────────────────────────────────────
-  rpc TriggerSleep(SleepRequest)        returns (SleepResponse);
+  rpc TriggerSleep(SleepRequest)          returns (SleepResponse);
   rpc InvokeZaratustra(ZaratustraRequest) returns (ZaratustraResponse);
 
   // ── Sensory Compression ───────────────────────────────────────
@@ -1150,7 +1150,7 @@ service NietzscheDB {
   rpc CacheSet(CacheSetRequest)           returns (StatusResponse);
   rpc CacheGet(CacheGetRequest)           returns (CacheGetResponse);
   rpc CacheDel(CacheDelRequest)           returns (StatusResponse);
-  rpc ReapExpired(ReapExpiredRequest)      returns (ReapExpiredResponse);
+  rpc ReapExpired(ReapExpiredRequest)     returns (ReapExpiredResponse);
 
   // ── Change Data Capture ───────────────────────────────────────
   rpc SubscribeCDC(CdcRequest)            returns (stream CdcEvent);
@@ -1161,7 +1161,7 @@ service NietzscheDB {
   rpc CausalNeighbors(CausalNeighborsRequest)       returns (CausalNeighborsResponse);
   rpc CausalChain(CausalChainRequest)               returns (CausalChainResponse);
   rpc KleinPath(KleinPathRequest)                   returns (KleinPathResponse);
-  rpc IsOnShortestPath(ShortestPathCheckRequest)     returns (ShortestPathCheckResponse);
+  rpc IsOnShortestPath(ShortestPathCheckRequest)    returns (ShortestPathCheckResponse);
 
   // ── Cluster ─────────────────────────────────────────────────
   rpc ExchangeGossip(GossipRequest)       returns (GossipResponse);
@@ -2155,17 +2155,17 @@ NietzscheDB/
 ├── .github/workflows/        ← CI + deploy pipelines
 ├── crates/
 │   ├── nietzsche-core/      ← Poincare HNSW, distance metrics, SIMD
-│   ├── nietzsche-vecstore/     ← mmap segments, WAL v3
-│   ├── nietzsche-hnsw/     ← HNSW graph, ArcSwap lock-free updates
-│   ├── nietzsche-baseserver/    ← gRPC server, multi-tenancy, replication
+│   ├── nietzsche-vecstore/  ← mmap segments, WAL v3
+│   ├── nietzsche-hnsw/      ← HNSW graph, ArcSwap lock-free updates
+│   ├── nietzsche-baseserver/← gRPC server, multi-tenancy, replication
 │   ├── nietzsche-proto/     ← protobuf definitions
 │   ├── nietzsche-cli/       ← CLI tools (ratatui TUI)
 │   ├── nietzsche-embed/     ← ONNX + remote embedding
 │   ├── nietzsche-wasm/      ← WASM / browser / IndexedDB
-│   ├── nietzsche-rsdk/       ← NietzscheDB Rust client
-│   ├── nietzsche-graph/      ← multi-manifold graph engine     [Phases 1-3]
-│   ├── nietzsche-hyp-ops/    ← multi-manifold geometry (Poincaré·Klein·Riemann·Minkowski)
-│   ├── nietzsche-query/      ← NQL parser + executor           [Phase 4]
+│   ├── nietzsche-rsdk/      ← NietzscheDB Rust client
+│   ├── nietzsche-graph/     ← multi-manifold graph engine     [Phases 1-3]
+│   ├── nietzsche-hyp-ops/   ← multi-manifold geometry (Poincaré·Klein·Riemann·Minkowski)
+│   ├── nietzsche-query/     ← NQL parser + executor           [Phase 4]
 │   ├── nietzsche-lsystem/    ← L-System + Hausdorff pruning    [Phase 5]
 │   ├── nietzsche-pregel/     ← heat kernel diffusion           [Phase 6]
 │   ├── nietzsche-sleep/      ← sleep/reconsolidation cycle     [Phase 8]
