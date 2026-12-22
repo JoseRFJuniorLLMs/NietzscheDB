@@ -124,15 +124,15 @@ NietzscheDB doesn't just store data; it projects it across four distinct manifol
 ```
 ┌─────────────────────────────────────────────────────────┐
 │                                                         │
-│           MULTI-MANIFOLD GRAPH DATABASE                │
-│    Poincaré · Klein · Riemann · Minkowski              │
+│           MULTI-MANIFOLD GRAPH DATABASE                 │
+│    Poincaré · Klein · Riemann · Minkowski               │
 │                                                         │
-│   · Perspektive.js 0.1.3 native visual cortex          │
-│   · Causal Scrubber (Minkowski Time Machine)           │
-│   · Counterfactual UI (Speculative Reasoning)          │
+│   · Perspektive.js 0.1.3 native visual cortex           │
+│   · Causal Scrubber (Minkowski Time Machine)            │
+│   · Counterfactual UI (Speculative Reasoning)           │
 │   · Autonomous fractal growth via L-System rules        │
 │   · Multi-scale search via hyperbolic heat diffusion    │
-│   · Fast Boot (WAL truncation + parallel rayon loading)  │
+│   · Fast Boot (WAL truncation + parallel rayon loading) │
 │   · Active memory reconsolidation during sleep cycles   │
 │   · GPU (cuVS) / TPU (PJRT) accelerated vector search   │
 │   · Hegelian Dialectic Engine (automated synthesis)     │
@@ -143,21 +143,21 @@ NietzscheDB doesn't just store data; it projects it across four distinct manifol
 │   · Knowledge Compression (semantic deduplication)      │
 │   · Hyperbolic Sharding (Poincaré-aware partitioning)   │
 │   · Cognitive Flywheel (unified autonomous feedback)    │
-│   · Hydraulic Flow Engine (Constructal + Murray's Law) │
-│   · EpistemologyDaemon (Karpathy autoresearch loop)    │
-│   · NietzscheLab (autonomous epistemic evolution)     │
-│   · Epistemic Metrics (hierarchy/coherence/coverage)  │
-│   · ShadowTGC (full TGC on lightweight ShadowGraph)    │
-│   · Morning Report (post-sleep discovery summary)      │
-│   · NodeLedger (per-action CPU cost tracking)          │
-│   · force_evolution MCP tool (LLM mutation bridge)     │
-│   · NietzscheEvolve (AlphaEvolve-inspired self-tuning)│
-│   · ParameterEvolve (evolutionary HNSW optimization)  │
-│   · EnergyEvolve (evolved energy landscape functions) │
-│   · CogEvolve (evolved cognitive strategies for EVA)  │
-│   · HypothesisEvolve (LLM prompt meta-evolution)     │
-│   · React Dashboard via rust-embed (zero external deps)│
-│   · Poincaré 3D coords in /api/graph visualization    │
+│   · Hydraulic Flow Engine (Constructal + Murray's Law)  │
+│   · EpistemologyDaemon (Karpathy autoresearch loop)     │
+│   · NietzscheLab (autonomous epistemic evolution)       │
+│   · Epistemic Metrics (hierarchy/coherence/coverage)    │
+│   · ShadowTGC (full TGC on lightweight ShadowGraph)     │
+│   · Morning Report (post-sleep discovery summary)       │
+│   · NodeLedger (per-action CPU cost tracking)           │
+│   · force_evolution MCP tool (LLM mutation bridge)      │
+│   · NietzscheEvolve (AlphaEvolve-inspired self-tuning)  │
+│   · ParameterEvolve (evolutionary HNSW optimization)    │
+│   · EnergyEvolve (evolved energy landscape functions)   │
+│   · CogEvolve (evolved cognitive strategies for EVA)    │
+│   · HypothesisEvolve (LLM prompt meta-evolution)        │
+│   · React Dashboard via rust-embed (zero external deps) │
+│   · Poincaré 3D coords in /api/graph visualization      │
 │                                                         │
 └─────────────────────────────────────────────────────────┘
 ```
@@ -220,13 +220,13 @@ NietzscheDB is built as a **Rust nightly workspace** with 42+ crates in two laye
 │                         NietzscheDB Layer (32 crates)                        │
 │                                                                              │
 │  Engine:     nietzsche-graph    nietzsche-query     nietzsche-hyp-ops        │
-│  AGI:        nietzsche-agi (17 modules, 7K LOC, 123 tests)                  │
+│  AGI:        nietzsche-agi (17 modules, 7K LOC, 123 tests)                   │
 │  Growth:     nietzsche-lsystem  nietzsche-pregel    nietzsche-sleep          │
 │  Evolution:  nietzsche-zaratustra nietzsche-epistemics                       │
 │  Analytics:  nietzsche-algo     nietzsche-sensory                            │
 │  Visionary:  nietzsche-dream    nietzsche-narrative  nietzsche-agency        │
 │  Neural:     nietzsche-rl       nietzsche-neural    nietzsche-gnn            │
-│  Neural ML:  nietzsche-vqvae   nietzsche-embed     nietzsche-mcts           │
+│  Neural ML:  nietzsche-vqvae   nietzsche-embed     nietzsche-mcts            │
 │  Wiederkehr: nietzsche-wiederkehr (+ anomaly detector)                       │
 │  Infra:      nietzsche-api      nietzsche-server    nietzsche-cluster        │
 │  SDKs:       nietzsche-sdk      nietzsche-mcp                                │
@@ -234,13 +234,13 @@ NietzscheDB is built as a **Rust nightly workspace** with 42+ crates in two laye
 │  Search:     nietzsche-filtered-knn  nietzsche-named-vectors  nietzsche-pq   │
 │  Index:      nietzsche-secondary-idx                                         │
 │  Observe:    nietzsche-metrics                                               │
-│  Storage:    nietzsche-swartz   nietzsche-media      nietzsche-kafka          │
+│  Storage:    nietzsche-swartz   nietzsche-media      nietzsche-kafka         │
 ├──────────────────────────────────────────────────────────────────────────────┤
-│                     NietzscheDB Layer (9 crates — fork base)                │
+│                     NietzscheDB Layer (9 crates — fork base)                 │
 │                                                                              │
-│  nietzsche-core   nietzsche-hnsw   nietzsche-vecstore                       │
-│  nietzsche-baseserver nietzsche-proto   nietzsche-cli                         │
-│  nietzsche-embed  nietzsche-wasm    nietzsche-rsdk                         │
+│  nietzsche-core   nietzsche-hnsw   nietzsche-vecstore                        │
+│  nietzsche-baseserver nietzsche-proto   nietzsche-cli                        │
+│  nietzsche-embed  nietzsche-wasm    nietzsche-rsdk                           │
 └──────────────────────────────────────────────────────────────────────────────┘
 ```
 
