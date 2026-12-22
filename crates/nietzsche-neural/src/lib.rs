@@ -47,9 +47,12 @@ impl ModelRegistry {
     }
 
     pub fn load_model(&self, meta: ModelMetadata) -> Result<()> {
+        // ort >= 2.0.0-rc.14 requires an explicit Environment for every session.
+        let environment = ort::init().build()?;
+
         #[cfg(feature = "cuda")]
         let session = {
-            let builder = Session::builder()?;
+            let builder = Session::builder(&environment)?;
             let builder = builder
                 .with_execution_providers([CUDAExecutionProvider::default().build()])
                 .map_err(|e| {
@@ -61,7 +64,7 @@ impl ModelRegistry {
         };
 
         #[cfg(not(feature = "cuda"))]
-        let session = Session::builder()?.commit_from_file(&meta.path)?;
+        let session = Session::builder(&environment)?.commit_from_file(&meta.path)?;
 
         #[cfg(feature = "cuda")]
         tracing::info!(model = %meta.name, "Model loaded with CUDA execution provider (GPU)");
