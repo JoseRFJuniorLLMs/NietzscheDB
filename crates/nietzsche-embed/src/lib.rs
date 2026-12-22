@@ -82,7 +82,9 @@ impl OnnxVectorizer {
         let tokenizer = Tokenizer::from_file(tokenizer_path)
             .map_err(|e| anyhow::anyhow!("Failed to load tokenizer: {e}"))?;
 
-        let builder = Session::builder()?;
+        // ort >= 2.0.0-rc.14 requires an explicit Environment for every session.
+        let environment = ort::init().build()?;
+        let builder = Session::builder(&environment)?;
 
         #[cfg(feature = "cuda")]
         let builder = builder
