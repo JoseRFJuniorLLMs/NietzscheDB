@@ -1406,7 +1406,7 @@ NQL-36 ANY/ALL quantifiers                ✅ COMPLETE  (existential/universal o
 NQL-37 FETCH HTTP client                  ✅ COMPLETE  (GET/POST with HEADERS, INTO, UNWIND)
 NQL-38 STREAM real-time events            ✅ COMPLETE  (MATCH pattern WITH THROTTLE interval)
 NQL-39 REGISTER/DROP/SHOW FUNCTION        ✅ COMPLETE  (UDFs in NQL or external languages)
-NQL-40 ASK ... ABOUT LLM integration     ✅ COMPLETE  (query AI models with graph CONTEXT)
+NQL-40 ASK ... ABOUT LLM integration      ✅ COMPLETE  (query AI models with graph CONTEXT)
 NQL-41 SCHEDULE cron automation           ✅ COMPLETE  (EVERY interval, DROP/SHOW SCHEDULES)
 NQL-42 IMPORT external data               ✅ COMPLETE  (CSV/JSON/Parquet INTO collection)
 
@@ -1421,7 +1421,7 @@ GE-6  Task-type aware asymmetric retrieval  ✅ COMPLETE  (embed_query vs embed_
 ── NQL 3.0 Sprint (2026-03-01) ─────────────────────
 NQL-8  OPTIONAL MATCH (left-outer-join)    ✅ COMPLETE
 NQL-9  UNION / UNION ALL                   ✅ COMPLETE
-NQL-10 CASE WHEN expression               ✅ COMPLETE
+NQL-10 CASE WHEN expression                ✅ COMPLETE
 NQL-11 IS NULL / IS NOT NULL               ✅ COMPLETE
 NQL-12 Regex matching (=~)                 ✅ COMPLETE
 NQL-13 EXISTS subquery                     ✅ COMPLETE
@@ -1432,7 +1432,7 @@ NQL-17 MEASURE TENSION / MEASURE TGC       ✅ COMPLETE
 NQL-18 FIND NEAREST                        ✅ COMPLETE
 NQL-19 COLLECT aggregation                 ✅ COMPLETE
 NQL-20 30+ built-in functions              ✅ COMPLETE  (string: 11, math: 10, cast: 4, null: 1)
-NQL-21 5 physicist cognitive functions      ✅ COMPLETE  (Boltzmann, Helmholtz, Lyapunov, Prigogine, Erdős)
+NQL-21 5 physicist cognitive functions     ✅ COMPLETE  (Boltzmann, Helmholtz, Lyapunov, Prigogine, Erdős)
 NQL-22 Null-safe comparison semantics      ✅ COMPLETE  (SQL-like NULL propagation)
 
 ── EVA Compatibility Sprint (2026-02-21) ──────────
@@ -1440,7 +1440,7 @@ A.1   Multi-Metric HNSW fix + DotProduct   ✅ COMPLETE  (Euclidean bug fixed, D
 A.2   EmbeddedVectorStore as default       ✅ COMPLETE  (Mock → Embedded, real HNSW by default)
 B.2   KNN metadata filter push-down        ✅ COMPLETE  (MetadataFilter → RoaringBitmap pre-filter)
 D.1   MergeEdge ON MATCH + edge metadata   ✅ COMPLETE  (update_edge_metadata + WAL entries)
-D.2   IncrementEdgeMeta RPC               ✅ COMPLETE  (atomic counter increment on edges)
+D.2   IncrementEdgeMeta RPC                ✅ COMPLETE  (atomic counter increment on edges)
 E.1   Persistent secondary index registry  ✅ COMPLETE  (create/drop/list + backfill + startup load)
 E.2   NQL executor index integration       ✅ COMPLETE  (auto O(log N) scan for indexed WHERE)
 E.3   Index management gRPC RPCs           ✅ COMPLETE  (CreateIndex/DropIndex/ListIndexes)
@@ -1453,7 +1453,7 @@ NQL-4 CREATE with TTL support               ✅ COMPLETE  (ttl property → expi
 NQL-5 DETACH DELETE                         ✅ COMPLETE  (node + all incident edges)
 NQL-6 Edge property access in WHERE/RETURN  ✅ COMPLETE  (edge alias -[r:TYPE]-> with r.field)
 NQL-7 ORDER BY on edge properties           ✅ COMPLETE  (r.weight, r.created_at, etc.)
-Ph.C  NietzscheDB-compatible cache RPCs           ✅ COMPLETE  (CacheSet/Get/Del + ReapExpired)
+Ph.C  NietzscheDB-compatible cache RPCs     ✅ COMPLETE  (CacheSet/Get/Del + ReapExpired)
 Ph.F  Sensory RPCs (fully connected)        ✅ COMPLETE  (insert/get/reconstruct/degrade)
 Ph.G  Per-collection RwLock concurrency     ✅ COMPLETE  (DashMap + tokio::sync::RwLock)
 
